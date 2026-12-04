@@ -695,6 +695,25 @@
     "tags": ["AE", "GTO", "PP"],
     "types": ["WFM", "DFT"]
   },
+  "GENESIS": {
+    "acceleration": ["MPI", "OpenMP", "Cuda"],
+    "apis": [],
+    "author_name": "Sugita",
+    "benchmarks": [],
+    "distribution_channels": ["Source"],
+    "element_coverage": null,
+    "homepage": "https://github.com/genesis-release-r-ccs/genesis",
+    "cost": "free",
+    "source": "copyleft",
+    "license": "LGPL-3.0",
+    "name": "GENESIS",
+    "notes": "Two all-atom MD simulators (ATDYN, SPDYN) and the coarse-grained CGDYN. GPU acceleration in SPDYN.",
+    "query_method": "search term",
+    "query_publication_id": null,
+    "query_string": "\"GENESIS\" \"ATDYN\" OR \"SPDYN\" OR \"CGDYN\"",
+    "tags": [],
+    "types": ["FF"]
+  },
   "GPAW": {
     "acceleration": ["MPI", "OpenMP"],
     "apis": [],
