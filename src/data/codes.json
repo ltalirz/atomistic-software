@@ -1428,7 +1428,7 @@
     "benchmarks": [],
     "distribution_channels": ["Source", "conda", "EasyBuild"],
     "element_coverage": null,
-    "homepage": "https://github.com/iRASPA/RASPA2",
+    "homepage": "https://github.com/iRASPA/RASPA3",
     "cost": "free",
     "source": "permissive",
     "license": "MIT",
@@ -1436,7 +1436,7 @@
     "notes": null,
     "query_method": "search term",
     "query_publication_id": null,
-    "query_string": "\"RASPA\" OR \"RASPA2\" Dubbeldam",
+    "query_string": "\"RASPA\" OR \"RASPA2\" OR \"RASPA3\" Dubbeldam",
     "tags": [],
     "types": ["FF"]
   },
