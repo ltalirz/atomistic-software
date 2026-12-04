@@ -1428,7 +1428,7 @@
     "benchmarks": [],
     "distribution_channels": ["Source", "conda", "EasyBuild"],
     "element_coverage": null,
-    "homepage": "https://github.com/iRASPA/RASPA2",
+    "homepage": "https://github.com/iRASPA/RASPA3",
     "cost": "free",
     "source": "permissive",
     "license": "MIT",
