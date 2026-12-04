@@ -1436,7 +1436,7 @@
     "notes": null,
     "query_method": "search term",
     "query_publication_id": null,
-    "query_string": "\"RASPA\" OR \"RASPA2\" Dubbeldam",
+    "query_string": "\"RASPA\" OR \"RASPA2\" OR \"RASPA3\" Dubbeldam",
     "tags": [],
     "types": ["FF"]
   },
